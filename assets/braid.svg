@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Braid">
+  <title>Braid</title>
+  <rect width="256" height="256" rx="56.32" fill="#081115"/>
+  <path d="M72 44V212" fill="none" stroke="#E2EDF2" stroke-width="14" stroke-linecap="round"/>
+  <path d="M72 184C72 146 132 150 132 114V92C132 68 72 72 72 56" fill="none" stroke="#45D09E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M72 162C72 132 184 142 184 108V44" fill="none" stroke="#9BE7CA" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="72" cy="56" r="14" fill="#E2EDF2"/>
+  <circle cx="72" cy="126" r="14" fill="#E2EDF2"/>
+  <circle cx="72" cy="184" r="14" fill="#E2EDF2"/>
+  <circle cx="132" cy="108" r="14" fill="#45D09E"/>
+  <circle cx="184" cy="82" r="14" fill="#9BE7CA"/>
+</svg>
