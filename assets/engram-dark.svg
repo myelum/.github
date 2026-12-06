@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="engram — memory trace">
+  <title>engram — memory trace</title>
+  <rect width="512" height="512" rx="112" fill="#0D1017"/>
+  <path d="M180.00 124.36A152 152 0 0 1 332.00 124.36M387.64 180.00A152 152 0 0 1 387.64 332.00M332.00 387.64A152 152 0 0 1 180.00 387.64M124.36 332.00A152 152 0 0 1 124.36 180.00" fill="none" stroke="#F4F6FA" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 262L238 300L314 220" fill="none" stroke="#2EE8C8" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

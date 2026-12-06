@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="reflex — calibrated gate">
+  <title>reflex — calibrated gate</title>
+  <rect width="512" height="512" rx="112" fill="#F4F6FA"/>
+  <path d="M104 360H168C184.48 360.00 198.87 349.10 212.12 332.28M299.88 179.72C313.13 162.90 327.52 152.00 344 152H408" fill="none" stroke="#0D1017" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="32" fill="#0A8F7A"/>
+</svg>
