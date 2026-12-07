@@ -57,6 +57,8 @@ flowchart LR
 
 ## Native Developer Instruments
 
+Live suite roadmap: [roadmaps.erzago.duckdns.org](https://roadmaps.erzago.duckdns.org/)
+
 | | Instrument | Role | Stack |
 | :-: | :--- | :--- | :--- |
 | <img alt="navo" src="https://raw.githubusercontent.com/myelum/.github/main/assets/navo.svg" width="24" height="24"> | **[navo](https://github.com/myelum/navo)** | Keyboard-first native file manager built on a shared real-time index (`navo-index`, `v1.0.1` pre-release) | Rust · GPUI |
