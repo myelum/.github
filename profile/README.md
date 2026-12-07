@@ -40,9 +40,10 @@ flowchart LR
 
 - **Measured context lift**: `-32.9%` to `-72.3%` prompt tokens and `1.01x` to `2.30x` end-to-end wall speedup across 8 verified coding A/B suites (including full preprocessing time).
 - **Deterministic Rust core**: `4.1 ms` blast-radius graph on 48K-LOC CLI (`28.5 ms` on 851K-LOC monorepo), `-97.78%` CI log compression (`< 2 ms`), and `5-16 ms` AST skeleton packing (`-63.5%` to `-76.7%` tokens) with zero ML and zero network.
+- **Provider-agnostic & BYOK**: Works out of the box with OpenRouter ZDR, Gemini Decisions, any `openai-compatible` `/v1/chat/completions` API (OpenAI, corporate/Copilot gateways, OpenRouter Chat), and keyless local servers (Ollama, `llama-server`, vLLM on `127.0.0.1`), all configured in one `myelum.toml` `[reflex]` section.
 - **Air-gapped by construction**: `cargo install --path crates/myelum-cli --locked --no-default-features` strips `myelum-reflex` and all HTTP/TLS crates completely (`0` `ureq`/`rustls`/`webpki`/`reqwest`/`hyper` in `cargo tree`).
 - **Fail-closed zero-egress**: `.engram/no-egress`, `MYELUM_OFFLINE=1`, `DECIDE_OFFLINE=1`, and `--offline` block outbound network calls before any key read or socket dial.
-- **Verified quality**: `1,168` Rust tests + `26` Python adapter tests, `#![forbid(unsafe_code)]` across `core`/`lens`/`reflex`/`cli`, dual-licensed `MIT OR Apache-2.0`.
+- **Verified quality**: `1,183` Rust tests + `26` Python adapter tests, `#![forbid(unsafe_code)]` across `core`/`lens`/`reflex`/`cli`, dual-licensed `MIT OR Apache-2.0`.
 
 ---
 
