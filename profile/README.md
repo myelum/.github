@@ -38,12 +38,12 @@ flowchart LR
   REF --> CORE
 ```
 
-- **Measured context lift**: `-32.9%` to `-72.3%` prompt tokens and `1.01x` to `2.30x` end-to-end wall speedup across 8 verified coding A/B suites (including full preprocessing time).
-- **Deterministic Rust core**: `4.1 ms` blast-radius graph on 48K-LOC CLI (`28.5 ms` on 851K-LOC monorepo), `-97.78%` CI log compression (`< 2 ms`), and `5-16 ms` AST skeleton packing (`-63.5%` to `-76.7%` tokens) with zero ML and zero network.
+- **Measured context lift**: `-36%` to `-46%` prompt tokens across 8 tested models in isolated A/B coding evaluations (with `-29%` to `-40%` API cost on Claude models and equal quality scores on Sonnet and Opus; full methodology and wall-time trade-offs in [`docs/BENCHMARKS.md`](https://github.com/myelum/myelum/blob/main/docs/BENCHMARKS.md)).
+- **Deterministic Rust core**: `0.78 ms` native lifecycle hooks, `2.8-3.7 ms` read-only SQLite boot, `8.4 ms` AST context packing, and `< 2 ms` Stage-0 CI log slicing with zero ML and zero network.
 - **Provider-agnostic & BYOK**: Works out of the box with OpenRouter ZDR, Gemini Decisions, any `openai-compatible` `/v1/chat/completions` API (OpenAI, corporate/Copilot gateways, OpenRouter Chat), and keyless local servers (Ollama, `llama-server`, vLLM on `127.0.0.1`), all configured in one `myelum.toml` `[reflex]` section.
 - **Air-gapped by construction**: `cargo install --path crates/myelum-cli --locked --no-default-features` strips `myelum-reflex` and all HTTP/TLS crates completely (`0` `ureq`/`rustls`/`webpki`/`reqwest`/`hyper` in `cargo tree`).
 - **Fail-closed zero-egress**: `.engram/no-egress`, `MYELUM_OFFLINE=1`, `DECIDE_OFFLINE=1`, and `--offline` block outbound network calls before any key read or socket dial.
-- **Verified quality**: `1,183` Rust tests + `26` Python adapter tests, `#![forbid(unsafe_code)]` across `core`/`lens`/`reflex`/`cli`, dual-licensed `MIT OR Apache-2.0`.
+- **Verified quality**: `1,391` Rust tests + `26` Python adapter tests, `#![forbid(unsafe_code)]` across `core`/`lens`/`reflex`/`cli`, dual-licensed `MIT OR Apache-2.0`.
 
 ---
 
@@ -58,11 +58,9 @@ flowchart LR
 
 ## Native Developer Instruments
 
-Live suite roadmap: [roadmaps.erzago.duckdns.org](https://roadmaps.erzago.duckdns.org/)
-
 | | Instrument | Role | Stack |
 | :-: | :--- | :--- | :--- |
-| <img alt="navo" src="https://raw.githubusercontent.com/myelum/.github/main/assets/navo.svg" width="24" height="24"> | **[navo](https://github.com/myelum/navo)** | Keyboard-first native file manager built on a shared real-time index (`navo-index`, `v1.0.1` pre-release) | Rust · GPUI |
+| <img alt="navo" src="https://raw.githubusercontent.com/myelum/.github/main/assets/navo.svg" width="24" height="24"> | **[navo](https://github.com/myelum/navo)** | Keyboard-first native file manager built on a shared real-time index (`navo-index`, `v1.0.2` pre-release) | Rust · GPUI |
 | <img alt="vane" src="https://raw.githubusercontent.com/myelum/.github/main/assets/vane.png" width="24" height="24"> | **[vane](https://github.com/myelum/vane)** | Sub-10 ms global desktop launcher and instant search companion over `navo-index` | Rust · GPUI |
 | <img alt="sidewise" src="https://raw.githubusercontent.com/myelum/.github/main/assets/sidewise.svg" width="24" height="24"> | **[sidewise](https://github.com/myelum/sidewise)** | Native folder, file, and Git ref comparison and merge tool (standalone & embedded) | Rust · GPUI |
 | <img alt="braid" src="https://raw.githubusercontent.com/myelum/.github/main/assets/braid.svg" width="24" height="24"> | **braid** | Multi-repo Git fleet, GPU commit graph, worktrees & forge manager *(Wave 5)* | Rust · GPUI |
